@@ -8,3 +8,6 @@ i can use LED strips ->WS2812B
 
 Light Sensor -> using a BH1750
 
+TSL CQ robot light sensor
+ESP32/ARDUINO 
+ WS2812B LED
