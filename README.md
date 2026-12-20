@@ -1,2 +1,7 @@
 # Auto-Light-switch
 my first half life project, im trying to actually understand and make a prokject, this one will be useful in automatically sensing the light in a room and putting a light on after detecting the light level, you can also control how bright you want it to be via phone
+
+Right now ive got the light switch into working with the ws2812B LED which i soldered the end to connectors so it can work.
+and changed the code as ive shown in the newest code update.
+
+I still need to integrate it with the ESP32, for when i want to use an app to change its colout, and use bluetooth. For now its working well within the Arduino however current code isnt changing beughtness, recating to PWM level.
