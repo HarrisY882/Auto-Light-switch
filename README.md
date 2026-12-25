@@ -8,3 +8,5 @@ I still need to integrate it with the ESP32, for when i want to use an app to ch
 
 25/12/25 - I need to change the formula for calculating how bright it is because i feel like its innacurate. The light also isnt coming on right now.
 The light still is to change colour but mostly brightness.
+
+11:09 going to work on the formula for. light.
