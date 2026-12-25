@@ -10,3 +10,11 @@ I still need to integrate it with the ESP32, for when i want to use an app to ch
 The light still is to change colour but mostly brightness.
 
 11:09 going to work on the formula for. light.
+
+
+11:14 WS now work and brightness adjusts only issue was i forgot to put pixels.show(); within the actual loop[.
+
+11:29 i want to add a fade affect to the light so im going to add a capcitator between the circuit This didnt work. might revisit.
+
+11:40 - the light changing brightness is working now im going to try switch it onto the esp32.
+
