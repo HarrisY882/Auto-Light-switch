@@ -18,3 +18,4 @@ The light still is to change colour but mostly brightness.
 
 11:40 - the light changing brightness is working now im going to try switch it onto the esp32.
 
+27/12/26 - GOT IT SETUP WIUTH RESP NOW NEED TO WORK ON THE CODE and will also get it setup so i can control via bluetooth.
